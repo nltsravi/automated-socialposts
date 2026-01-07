@@ -1,0 +1,29 @@
+{
+  "name": "automated-socialposts",
+  "version": "1.0.0",
+  "description": "Automated Social Posts",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nltsravi/automated-socialposts.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/nltsravi/automated-socialposts/issues"
+  },
+  "homepage": "https://github.com/nltsravi/automated-socialposts#readme",
+  "dependencies": {
+    "@actions/core": "^2.0.1",
+    "axios": "^1.13.2",
+    "date-fns": "^4.1.0",
+    "dotenv": "^17.2.3",
+    "twitter-api-v2": "^1.28.0",
+    "winston": "^3.19.0"
+  }
+}

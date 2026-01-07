@@ -1,0 +1,10 @@
+name: 'Automated Social Posts'
+description: 'Fetch tech news and post to social platforms'
+inputs:
+  dry-run:
+    description: 'Run without posting'
+    required: false
+    default: 'false'
+runs:
+  using: 'node20'
+  main: 'index.js'
